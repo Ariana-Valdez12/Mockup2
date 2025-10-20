@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+body{
+    background-color: rgb(255, 221, 180);
+}
+
+.logotipo{
+    width: 10px;
+    height: auto;
+    border-radius: 100%;
+}
+nav{
+    width: auto;
+    background-color: #6b4412;
+    padding: 20px;
+    margin: 0;
+}
+
+.container a{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    color: aliceblue;
+    padding: 28px 45px;
+    border-radius: 30px;
+}
+
+.container img{
+width: 70px;
+height: auto;
+overflow: auto;
+margin-top: -20px;
+
+}
+
+.container a:hover{
+    background-color:rgb(189, 125, 65);
+}
+
+.container .row div{
+     display: flex;
+    position:relative;
+}
+
+.inicio{
+    background-image: url('../img/coffee-6984075_1280.jpg');
+    width: 1343px;
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.inicio h1{
+    color:white;
+    letter-spacing: 5px;
+    font-family: fantasy;
+    position: center;
+    padding-top: 5%;
+    font-size: 300%;
+}
+
+section .platillos{
+   display: flex;
+   justify-content: center;
+
+}
+
+.blog{
+    width: 80%;
+    margin: 40% auto;
+    padding: 40px;
+    color: #ddd;
+    border-color: #6b4412;
+    background-color: rgb(56, 36, 19) ;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    border-radius: 15px;
+    text-align: center;    
+}
+
+.cajitas img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carrucel{
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+.carrucel img{
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* nuevo, ayuda a centra)*/
+    border-radius: 30px;
+}
+
+
+#productos{
+    flex: 3;
+    background-color: white;
+    padding: 20PX;
+    border-radius: 8PX;
+    box-shadow: 0 0 5PX rgba(0, 0, 0, 0.1);
+}
+img{
+    width: 200px;
+    height: auto;
+}
+.productos-grid{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.productos-grid article{
+   background-color: #f7faeb;
+   border: 1px solid #ddd;
+   border-radius: 8px;
+   width: 250px;
+   text-align: center;
+   box-shadow: 0 0 5PX rgba(0, 0, 0, 0.1); 
+}
+#productos article img{
+    width: 100%;
+    height: 200px;
+}
+
+
+footer{
+    width: 100%;
+    height: 200px;
+    background-color: #6b4412;
+padding-top: 50px;
+ text-align: center;
+ color: white;
+ padding: 15px;
+ height: 150px;
+}
+.fab{
+   color: white;
+   font-size: 1.6em;
+ }
+ .fab:hover{
+  color: #fff6a7;
+}
+#fa{
+   color: #fff6a7;
+}
+.fab{
+ margin: 0 10px;
+ }
+
+@media (max-width: 700px){
+
+   .inicio h1{
+    color:white;
+    letter-spacing: 2px;
+    font-family: fantasy;
+    position:absolute;
+    margin-top: 20%;
+    margin-left: 10%;
+    font-size: 40px;
+}
+.container a{
+    display: inline-block;
+    position: relative;
+    width: 15px;
+    height: 15px;
+    color: #6b4412;
+
+}
+.navegacion{
+    display: none;
+}
+}
